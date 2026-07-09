@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Synthex Techs | Engineering Tomorrow's Digital Products</title>
+  <meta name="description" content="We design, develop, and scale custom software that helps ambitious businesses grow. From AI-powered automation to SaaS platforms.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Global Animated Background -->
+  <canvas id="global-canvas"></canvas>
+
+  <!-- Custom Cursor Elements -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="logo" id="logo">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="var(--primary)" />
+              <stop offset="100%" stop-color="var(--secondary)" />
+            </linearGradient>
+          </defs>
+          <polygon points="50,12 85,32 85,72 50,92 15,72 15,32" stroke="url(#logoGrad)" stroke-width="6" fill="none" />
+          <path d="M62,35 C55,27 40,28 36,37 C32,46 54,48 56,58 C58,68 45,75 38,70" stroke="url(#logoGrad)" stroke-width="8" stroke-linecap="round" fill="none" />
+          <circle cx="50" cy="50" r="4" fill="var(--primary)" />
+        </svg>
+        <span class="logo-text">SYNTHEX <span>TECHS</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#what-we-build" class="nav-link">Products</a></li>
+          <li><a href="#engineering-hub" class="nav-link">Expertise</a></li>
+          <li><a href="#ai-showcase" class="nav-link">Agents</a></li>
+          <li><a href="#case-studies" class="nav-link">Work</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions-container">
+        <button class="btn-cmd-trigger" id="btn-cmd-trigger">
+          <span>Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <a href="#contact" class="btn btn-secondary">Book a Call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content reveal" id="hero-intro">
+        <div class="hero-badge">
+          <span></span> AI SOFTWARE ENGINEERING STUDIO
+        </div>
+        <h1 class="hero-title">
+          We Engineer The Software<br>
+          <span class="gradient-text">Behind Tomorrow's Businesses.</span>
+        </h1>
+        <p class="hero-description">
+          From startup MVPs to enterprise platforms, we build scalable SaaS products, mobile applications, AI-powered systems, and modern cloud solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Call</a>
+          <a href="#case-studies" class="btn btn-secondary">Explore Our Work</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="engine-container">
+          <div class="engine-header">
+            <span class="engine-title">SYNTHEX ENGINE</span>
+            <div class="engine-status"><span></span>SYSTEM ONLINE</div>
+          </div>
+          <div class="engine-flow">
+            <div class="engine-node node-active">Receiving Product Vision...</div>
+            <div class="engine-line line-active"></div>
+            <div class="engine-node node-done">✓ Business Analysis</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-done">✓ Product Architecture</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-done">✓ UX/UI Design</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-done">✓ Engineering</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-done">✓ AI Integration</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-done">✓ Cloud Deployment</div>
+            <div class="engine-line line-done"></div>
+            <div class="engine-node node-final">READY TO BUILD</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Trust Section -->
+  <section class="section" id="trust" style="padding: 3rem 0; border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); background: var(--bg-card);">
+    <div class="container" style="text-align: center;">
+      <p style="color: var(--text-secondary); margin-bottom: 2rem; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem;">Trusted by businesses building the future.</p>
+      <div class="trust-stats-grid reveal">
+        <div class="trust-stat">
+          <div class="stat-value">150+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="trust-stat">
+          <div class="stat-value">45+</div>
+          <div class="stat-label">SaaS Platforms</div>
+        </div>
+        <div class="trust-stat">
+          <div class="stat-value">99.9%</div>
+          <div class="stat-label">System Availability</div>
+        </div>
+        <div class="trust-stat">
+          <div class="stat-value">10K+</div>
+          <div class="stat-label">Development Hours Saved</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Why Synthex -->
+  <section class="section" id="why-synthex">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <h2 class="section-title">More Than Developers.<br><span class="gradient-text">Technology Partners.</span></h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 1rem auto 0;">Every successful digital product begins with understanding the business behind it. We collaborate closely with founders, startups, and enterprises to transform ideas into reliable, scalable software solutions.</p>
+      </div>
+      
+      <div class="why-grid reveal">
+        <div class="why-card">
+          <div class="why-icon">💡</div>
+          <h3 class="why-title">Product Strategy</h3>
+          <p class="why-desc">Understanding business before technology.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">⚡</div>
+          <h3 class="why-title">Modern Engineering</h3>
+          <p class="why-desc">Scalable architectures built for growth.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🧠</div>
+          <h3 class="why-title">AI Innovation</h3>
+          <p class="why-desc">Using AI where it creates real value.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🤝</div>
+          <h3 class="why-title">Long-Term Partnership</h3>
+          <p class="why-desc">Support beyond deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. What We Build -->
+  <section class="section" id="what-we-build" style="background: rgba(2, 6, 23, 0.5); border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Core Products</span>
+        <h2 class="section-title">What We Build</h2>
+      </div>
+      
+      <div class="outcomes-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">SaaS Platforms</h3>
+          <p class="outcome-desc">Subscription software, customer portals, admin dashboards, marketplaces.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">Web Applications</h3>
+          <p class="outcome-desc">Business software, internal tools, booking systems.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">Mobile Applications</h3>
+          <p class="outcome-desc">Cross-platform and native mobile experiences.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">Enterprise Software</h3>
+          <p class="outcome-desc">CRM, ERP, HRMS, inventory systems.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">AI Solutions</h3>
+          <p class="outcome-desc">Chatbots, AI assistants, workflow automation, intelligent analytics.</p>
+        </div>
+        <div class="outcome-card reveal">
+          <h3 class="outcome-title">Automation Systems</h3>
+          <p class="outcome-desc">Business workflows, document processing, integrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive Engineering Hub -->
+  <section class="section" id="engineering-hub">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Technical Divisions</span>
+        <h2 class="section-title">Interactive Engineering Hub</h2>
+      </div>
+
+      <div class="services-layout">
+        <div class="services-sidebar reveal">
+          <h3 style="color: var(--text-secondary); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 1.5rem; padding-left: 1rem;">ENGINEERING DIVISIONS</h3>
+          <ul class="services-list-menu">
+            <li class="services-menu-item active" data-service="saas">▸ SaaS Development <span class="services-menu-arrow">→</span></li>
+            <li class="services-menu-item" data-service="ai">▸ AI Engineering <span class="services-menu-arrow">→</span></li>
+            <li class="services-menu-item" data-service="mobile">▸ Mobile Development <span class="services-menu-arrow">→</span></li>
+            <li class="services-menu-item" data-service="enterprise">▸ Enterprise Systems <span class="services-menu-arrow">→</span></li>
+            <li class="services-menu-item" data-service="automation">▸ Automation <span class="services-menu-arrow">→</span></li>
+            <li class="services-menu-item" data-service="cloud">▸ Cloud <span class="services-menu-arrow">→</span></li>
+          </ul>
+        </div>
+
+        <div class="service-console reveal" id="service-console-panel">
+          <div class="console-header">
+            <span class="console-label">DIVISION DETAILS</span>
+            <div class="console-dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+          </div>
+          <div class="console-body">
+            <h3 class="service-console-title" id="console-service-title">CUSTOM SAAS DEVELOPMENT</h3>
+            <p class="service-console-desc" id="console-service-desc">We architect cloud-native SaaS platforms designed for subscription businesses, internal operations, customer portals, and B2B software products. Every solution is optimized for security, performance, and future scalability.</p>
+            
+            <div class="console-grid">
+              <div>
+                <h4 class="service-console-bullets-title">We Build</h4>
+                <ul class="service-console-bullets" id="console-service-bullets">
+                  <li class="service-console-bullet-item"><span>✓ Multi-tenant Platforms</span></li>
+                  <li class="service-console-bullet-item"><span>✓ Authentication</span></li>
+                  <li class="service-console-bullet-item"><span>✓ Billing Systems</span></li>
+                  <li class="service-console-bullet-item"><span>✓ Admin Dashboards</span></li>
+                  <li class="service-console-bullet-item"><span>✓ Analytics</span></li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="service-console-tech-title">Technology</h4>
+                <div class="service-console-tech-tags" id="console-service-techs">
+                  <span class="service-console-tech-tag">Next.js</span>
+                  <span class="service-console-tech-tag">Node.js</span>
+                  <span class="service-console-tech-tag">PostgreSQL</span>
+                  <span class="service-console-tech-tag">AWS</span>
+                  <span class="service-console-tech-tag">Stripe</span>
+                  <span class="service-console-tech-tag">Supabase</span>
+                </div>
+                
+                <h4 class="service-console-tech-title" style="margin-top: 1.5rem;">Timeline</h4>
+                <div style="color: var(--text-primary); font-family: var(--font-mono); font-size: 1.2rem; margin-bottom: 1.5rem;" id="console-service-timeline">
+                  8–12 Weeks
+                </div>
+                
+                <a href="#contact" class="btn btn-primary" style="width: 100%; text-align: center;">Book a Call</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. AI Advantage -->
+  <section class="section" id="ai-advantage" style="border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); background: var(--bg-card);">
+    <div class="container">
+      <div class="advantage-layout">
+        <div class="reveal">
+          <h2 class="section-title">Engineering Powered<br><span class="gradient-text">by Intelligence</span></h2>
+          <p class="hero-description" style="margin-bottom: 2rem;">
+            Instead of replacing engineers, we use artificial intelligence to accelerate product discovery, improve software quality, automate repetitive workflows, and build smarter user experiences.
+          </p>
+        </div>
+        <div class="advantage-formula reveal">
+          <div class="flow-box">Business Vision</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-box">Engineering</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-box highlight-box">AI Intelligence</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-box final-box">Production Software</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6b. Interactive AI Agent Showcase -->
+  <section class="section" id="ai-showcase" style="border-bottom: 1px solid var(--glass-border); background: rgba(2, 6, 23, 0.3);">
+    <div class="container">
+      <div class="section-title-wrap reveal" style="text-align: center; margin-bottom: 3rem;">
+        <span class="section-tag">Live Showcase</span>
+        <h2 class="section-title">Interactive Agent Playground</h2>
+        <p class="section-subtitle" style="max-width: 700px; margin: 1rem auto 0;">Interact with working mockups of AI Agents developed by our engineering team to solve real business challenges.</p>
+      </div>
+
+      <div class="playground-layout reveal">
+        <div class="agent-selector">
+          <button class="agent-btn active" data-agent="support">
+            <div class="agent-name">SupportAgent-V2</div>
+            <div class="agent-role">Automated Customer Relations</div>
+          </button>
+          <button class="agent-btn" data-agent="code">
+            <div class="agent-name">ArchitectBot</div>
+            <div class="agent-role">Structural Database Engineer</div>
+          </button>
+          <button class="agent-btn" data-agent="data">
+            <div class="agent-name">ExtractNet</div>
+            <div class="agent-role">Document & Invoice Parser</div>
+          </button>
+        </div>
+
+        <div class="chat-console">
+          <div class="chat-header">
+            <div class="chat-agent-info">
+              <span class="chat-agent-status"></span>
+              <span class="chat-agent-title" id="chat-active-agent-name">SupportAgent-V2 // ONLINE</span>
+            </div>
+            <div class="chat-dots"><span class="chat-dot"></span><span class="chat-dot"></span><span class="chat-dot"></span></div>
+          </div>
+          <div class="chat-body" id="chat-messages-container">
+            <div class="chat-message agent">
+              Hello! I am SupportAgent-V2, a customized customer relations model. Ask me how I integrate with CRMs to qualification-route sales leads!
+            </div>
+          </div>
+          <div class="chat-input-bar">
+            <input type="text" class="chat-input" id="chat-user-input" placeholder="Type a message to the agent..." autocomplete="off">
+            <button class="chat-send-btn" id="chat-send-btn">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Engineering Principles -->
+  <section class="section" id="principles">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Core Tenets</span>
+        <h2 class="section-title">Our Engineering Principles</h2>
+      </div>
+      <div class="principles-grid reveal">
+        <div class="principle-card">
+          <div class="principle-num">01</div>
+          <h3>Build for scalability.</h3>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">02</div>
+          <h3>Design for users.</h3>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">03</div>
+          <h3>Develop with security first.</h3>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">04</div>
+          <h3>Deliver with transparency.</h3>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">05</div>
+          <h3>Support for long-term success.</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Development Process -->
+  <section class="section" id="process" style="border-top: 1px solid var(--glass-border); background: rgba(2, 6, 23, 0.5);">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Workflow</span>
+        <h2 class="section-title">Development Process</h2>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline-step">
+          <div class="timeline-num">01</div><div class="timeline-node"></div>
+          <h3 class="timeline-title">Discovery</h3>
+          <p class="timeline-desc">Business workshops, planning, requirements.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-num">02</div><div class="timeline-node"></div>
+          <h3 class="timeline-title">Design</h3>
+          <p class="timeline-desc">UX research, wireframes, prototypes.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-num">03</div><div class="timeline-node"></div>
+          <h3 class="timeline-title">Development</h3>
+          <p class="timeline-desc">Frontend, backend, cloud infrastructure.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-num">04</div><div class="timeline-node"></div>
+          <h3 class="timeline-title">Quality Assurance</h3>
+          <p class="timeline-desc">Manual testing, AI-assisted testing, performance optimization, security validation.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="timeline-num">05</div><div class="timeline-node"></div>
+          <h3 class="timeline-title">Deployment</h3>
+          <p class="timeline-desc">Cloud deployment, monitoring, ongoing improvements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Technology Stack -->
+  <section class="section" id="tech-stack" style="border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Our Arsenal</span>
+        <h2 class="section-title">Modern Technologies We Trust</h2>
+      </div>
+      
+      <div class="tech-grid reveal">
+        <div class="tech-category">
+          <div class="tech-cat-header">
+            <span class="tech-cat-icon">🖥️</span>
+            <h3 class="tech-cat-title">Frontend</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Tailwind CSS</span>
+            <span class="tech-tag">Flutter</span>
+          </div>
+        </div>
+        
+        <div class="tech-category">
+          <div class="tech-cat-header">
+            <span class="tech-cat-icon">⚙️</span>
+            <h3 class="tech-cat-title">Backend</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Express</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">MongoDB</span>
+          </div>
+        </div>
+        
+        <div class="tech-category">
+          <div class="tech-cat-header">
+            <span class="tech-cat-icon">☁️</span>
+            <h3 class="tech-cat-title">Cloud</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">AWS</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">Vercel</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Supabase</span>
+          </div>
+        </div>
+        
+        <div class="tech-category">
+          <div class="tech-cat-header">
+            <span class="tech-cat-icon">🧠</span>
+            <h3 class="tech-cat-title">AI</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">OpenAI</span>
+            <span class="tech-tag">Claude</span>
+            <span class="tech-tag">LangChain</span>
+            <span class="tech-tag">Pinecone</span>
+            <span class="tech-tag">ElevenLabs</span>
+          </div>
+        </div>
+        
+        <div class="tech-category">
+          <div class="tech-cat-header">
+            <span class="tech-cat-icon">💳</span>
+            <h3 class="tech-cat-title">Payments</h3>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">Stripe</span>
+            <span class="tech-tag">Razorpay</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Industries We Empower -->
+  <section class="section" id="industries" style="background: var(--bg-card); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Sectors</span>
+        <h2 class="section-title">Industries We Empower</h2>
+      </div>
+      
+      <div class="industries-grid reveal">
+        <div class="industry-card">
+          <h3>Real Estate</h3>
+          <p>CRM platforms, property management software, AI lead qualification, appointment scheduling, and customer engagement solutions.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Healthcare</h3>
+          <p>Patient portals, appointment systems, healthcare management platforms, secure records, and AI-assisted operational tools.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Finance</h3>
+          <p>Financial dashboards, secure transaction platforms, banking integrations, reporting systems, and automation solutions.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Retail & E-commerce</h3>
+          <p>Inventory systems, customer portals, online stores, payment integrations, recommendation engines, and logistics management.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Education</h3>
+          <p>Learning management systems, student portals, online classrooms, assessments, and AI-powered learning experiences.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Hospitality</h3>
+          <p>Booking engines, property management, guest experience portals, and operational automation.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Logistics</h3>
+          <p>Fleet tracking, route optimization AI, inventory management, and supply chain reporting platforms.</p>
+        </div>
+        <div class="industry-card">
+          <h3>Manufacturing</h3>
+          <p>ERP systems, quality control dashboards, predictive maintenance AI, and supply chain integrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Case Studies -->
+  <section class="section" id="case-studies">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Impact</span>
+        <h2 class="section-title">Case Studies</h2>
+      </div>
+      
+      <div class="portfolio-grid">
+        <!-- Case Study 1 -->
+        <div class="portfolio-card reveal">
+          <div class="portfolio-card-image">
+            <img src="assets/ai_network_visual_1783602254486.png" alt="AI Lead Platform">
+          </div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-client">AI Lead Qualification Platform</span>
+            <h3 class="portfolio-title">AI Inbound Sales Assistant</h3>
+            <p class="portfolio-desc"><strong>Challenge:</strong> Sales teams were losing leads due to delayed response times.</p>
+            <p class="portfolio-desc"><strong>Solution:</strong> Integrated an AI voice assistant directly into HubSpot CRM to qualify inbound inquiries instantly.</p>
+            <div class="portfolio-tag-row">
+              <span class="portfolio-metric-tag">⚡ 65% Faster Response</span>
+              <span class="portfolio-metric-tag">📈 3× More Leads</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 2 -->
+        <div class="portfolio-card reveal">
+          <div class="portfolio-card-image">
+            <img src="assets/saas_dashboard_ui_1783602245253.png" alt="SaaS Dashboard UI">
+          </div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-client">SaaS Operations Platform</span>
+            <h3 class="portfolio-title">Enterprise Dashboard & Pipeline</h3>
+            <p class="portfolio-desc"><strong>Challenge:</strong> Relying on manual spreadsheets caused operational errors and data silo issues.</p>
+            <p class="portfolio-desc"><strong>Solution:</strong> Built a centralized SaaS dashboard featuring automated data pipeline integration.</p>
+            <div class="portfolio-tag-row">
+              <span class="portfolio-metric-tag">⚙️ 70% Less Manual Work</span>
+              <span class="portfolio-metric-tag">🔗 100% Centralized Data</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 3 -->
+        <div class="portfolio-card reveal">
+          <div class="portfolio-card-image">
+            <img src="assets/mobile_app_ui_1783602265547.png" alt="Mobile App UI">
+          </div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-client">Fintech Wealth Management App</span>
+            <h3 class="portfolio-title">High-Performance Mobile Platform</h3>
+            <p class="portfolio-desc"><strong>Challenge:</strong> High trade friction due to real-time websocket connection dropouts.</p>
+            <p class="portfolio-desc"><strong>Solution:</strong> Re-engineered the local state management layer with resilient offline-first syncing and automatic reconnection triggers.</p>
+            <div class="portfolio-tag-row">
+              <span class="portfolio-metric-tag">⭐ 4.8 App Store Rating</span>
+              <span class="portfolio-metric-tag">📶 99.9% Connection Stability</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 4 -->
+        <div class="portfolio-card reveal">
+          <div class="portfolio-card-image">
+            <img src="assets/saas_dashboard_ui_1783602245253.png" alt="Fleet Routing ERP">
+          </div>
+          <div class="portfolio-card-content">
+            <span class="portfolio-client">Logistics Routing & Fleet ERP</span>
+            <h3 class="portfolio-title">Real-Time Routing & Optimization</h3>
+            <p class="portfolio-desc"><strong>Challenge:</strong> Multi-vehicle routing inefficiencies leading to high fuel spend and delivery delays.</p>
+            <p class="portfolio-desc"><strong>Solution:</strong> Developed a path optimization routing model using custom linear programming algorithms integrated directly into drivers' ERP devices.</p>
+            <div class="portfolio-tag-row">
+              <span class="portfolio-metric-tag">🚚 22% Fuel Cost Savings</span>
+              <span class="portfolio-metric-tag">🤖 100% Auto Dispatch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Testimonials Section -->
+  <section class="section" id="testimonials" style="border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border); background: var(--bg-card);">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Social Proof</span>
+        <h2 class="section-title">Trusted By Visionaries</h2>
+      </div>
+      <div class="testimonials-grid reveal">
+        <div class="testimonial-card">
+          <p class="testimonial-quote">"CEO Khushboo Mishra and the Synthex team acted as a true engineering partner, not just a vendor. Her ability to translate our complex business logic into a scalable SaaS architecture was incredible. They delivered a product that looks beautiful and performs flawlessly under heavy load."</p>
+          <h4 class="testimonial-author">Sarah Jenkins, CEO</h4>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-quote">"Their understanding of AI integration is unmatched in the agency space. We deployed a custom LLM tool that completely automated our internal document processing within weeks. The engineering quality and clean code practices gave our internal team a massive head start."</p>
+          <h4 class="testimonial-author">David Chen, CTO</h4>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-quote">"From UX design to backend cloud architecture, Synthex delivered our mobile application ahead of schedule with true native-level performance. They consistently communicated transparently and proactively solved technical risks before they became problems."</p>
+          <h4 class="testimonial-author">Elena Rodriguez, Founder</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. FAQ Section -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-title-wrap reveal">
+        <span class="section-tag">Knowledge Base</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question">How long does a project take?</button>
+          <div class="faq-answer"><p>Depending on complexity, MVPs usually take 8-12 weeks, while larger enterprise systems can take 4-6 months.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What industries do you work with?</button>
+          <div class="faq-answer"><p>We partner with companies in Real Estate, Healthcare, Finance, Retail, Education, Logistics, and Manufacturing.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can you modernize existing software?</button>
+          <div class="faq-answer"><p>Yes, we specialize in refactoring legacy codebases, migrating to modern cloud architectures, and completely redesigning user interfaces without losing your historical data.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you sign NDAs?</button>
+          <div class="faq-answer"><p>Absolutely. We are happy to sign Non-Disclosure Agreements before discussing any proprietary ideas or architectures.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Who owns the source code?</button>
+          <div class="faq-answer"><p>You do. Upon project completion and final payment, 100% of the intellectual property and source code is transferred to your organization.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What technologies do you use?</button>
+          <div class="faq-answer"><p>We build primarily with Next.js, React, Node.js, Python, PostgreSQL, and deploy on AWS or Vercel depending on scale requirements.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you provide maintenance?</button>
+          <div class="faq-answer"><p>Yes, we offer flexible long-term maintenance retainers to handle server monitoring, security patches, and future feature developments.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can you integrate AI into an existing application?</button>
+          <div class="faq-answer"><p>Yes. We can integrate OpenAI, Claude, or custom LLMs into your existing software via API to add intelligent features like semantic search, chatbots, or workflow automation.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How does your development process work?</button>
+          <div class="faq-answer"><p>We follow a rigorous agile process: Discovery, UI/UX Design, Development Sprints, QA Testing, and finally Production Launch.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do we get started?</button>
+          <div class="faq-answer"><p>Reach out via our contact form below. We will schedule a discovery call to review your goals and provide a high-level roadmap and estimate.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. About Us -->
+  <section class="section" id="about" style="border-top: 1px solid var(--glass-border); background: rgba(2, 6, 23, 0.5);">
+    <div class="container">
+      <div class="section-title-wrap reveal" style="text-align: center; margin-bottom: 4rem;">
+        <span class="section-tag">Founded by CEO Khushboo Mishra</span>
+        <h2 class="section-title">Engineering Software<br><span class="gradient-text">With Purpose.</span></h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 1rem auto 0;">Synthex Techs is a boutique software engineering studio helping startups, SMEs, and enterprises build scalable digital products. We combine modern engineering, product design, cloud technologies, and artificial intelligence to create software that solves real-world business challenges.</p>
+      </div>
+      
+      <div class="about-content-grid reveal">
+        <div class="about-story-card">
+          <h3 style="color: var(--primary); margin-bottom: 1rem;">Our Story</h3>
+          <p style="font-size: 1.2rem; font-weight: 500; color: #fff; margin-bottom: 1rem;">Technology should simplify business—not complicate it.</p>
+          <p style="margin-bottom: 1rem; line-height: 1.8;">Synthex Techs was founded by CEO Khushboo Mishra with a simple belief: businesses deserve software built specifically for their goals, not generic solutions that force them to adapt.</p>
+          <p style="line-height: 1.8;">Today, we partner with organizations to design, build, and scale custom SaaS platforms, mobile apps, enterprise systems, and AI-powered solutions that create lasting value.</p>
+        </div>
+        
+        <div class="about-mission-card">
+          <div style="margin-bottom: 2rem;">
+            <h3 style="color: var(--secondary); margin-bottom: 0.5rem;">Mission</h3>
+            <p style="line-height: 1.6;">To empower businesses with intelligent software that drives innovation, efficiency, and sustainable growth.</p>
+          </div>
+          <div>
+            <h3 style="color: var(--secondary); margin-bottom: 0.5rem;">Vision</h3>
+            <p style="line-height: 1.6;">To become a globally trusted engineering partner known for creating exceptional digital products.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="values-grid reveal" style="margin-top: 3rem;">
+        <div class="value-item">Innovation</div>
+        <div class="value-item">Quality</div>
+        <div class="value-item">Transparency</div>
+        <div class="value-item">Ownership</div>
+        <div class="value-item">Continuous Learning</div>
+        <div class="value-item">Long-Term Relationships</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. Contact Section -->
+  <section class="section" id="contact" style="border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="section-title-wrap reveal" style="text-align: center; margin-bottom: 4rem;">
+        <h2 class="section-title">Let's Engineer Something<br><span class="gradient-text">Extraordinary.</span></h2>
+        <p class="section-subtitle" style="max-width: 700px; margin: 1rem auto 0;">
+          Whether you have a detailed specification or just an early-stage idea, our engineering team is ready to help you transform it into a production-ready digital product.
+        </p>
+        <p class="section-subtitle" style="max-width: 700px; margin: 1rem auto 0;">
+          Tell us about your goals, challenges, and vision. We'll review your requirements, recommend the best technical approach, and prepare a roadmap tailored to your business.
+        </p>
+      </div>
+      
+      <div class="contact-form-wrapper reveal" style="max-width: 600px; margin: 0 auto; background: var(--bg-card); padding: 3rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+        <form class="contact-form" id="contact-form">
+          <div class="form-group-row">
+            <div class="form-group"><input type="text" class="form-input" required><label class="form-label">Name</label></div>
+            <div class="form-group"><input type="email" class="form-input" required><label class="form-label">Email</label></div>
+          </div>
+          <div class="form-group"><input type="text" class="form-input" required><label class="form-label">Company</label></div>
+          <div class="form-group"><textarea class="form-input" required></textarea><label class="form-label">Project details & goals...</label></div>
+          <button type="submit" class="btn btn-primary" id="form-submit" style="width: 100%;">Book a Call</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upgraded Footer Section -->
+  <footer class="footer" style="padding-top: 5rem;">
+    <div class="container">
+      <div class="footer-details-grid">
+        <div class="footer-column">
+          <span class="logo-text" style="color:#fff;">SYNTHEX <span>TECHS</span></span>
+          <p class="footer-desc" style="margin-top: 1rem; line-height: 1.6;">Engineering Tomorrow's Digital Products.</p>
+          <p style="margin-top: 1.5rem; font-size: 0.9rem;" class="footer-ceo-tag">FOUNDED & LED BY CEO KHUSHBOO MISHRA</p>
+        </div>
+        <div class="footer-column">
+          <h4>Expertise</h4>
+          <ul class="footer-links">
+            <li><a href="#what-we-build">SaaS Platforms</a></li>
+            <li><a href="#engineering-hub">AI Integration</a></li>
+            <li><a href="#tech-stack">Cloud Architecture</a></li>
+            <li><a href="#industries">Enterprise Modernization</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#principles">Principles</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li class="footer-info-item">Inquiries: <a href="mailto:khushboo@synthex.tech" style="color: var(--primary);">khushboo@synthex.tech</a></li>
+            <li class="footer-info-item">LinkedIn: <a href="https://linkedin.com" target="_blank">@synthex-tech</a></li>
+            <li class="footer-info-item">GitHub: <a href="https://github.com" target="_blank">@synthex-studios</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div style="text-align: center; color: var(--text-muted); font-size: 0.85rem; padding-bottom: 2rem;">
+        &copy; 2026 Synthex Techs. All Rights Reserved. Built for scalable success.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Command Panel modal dialog template (Ctrl + K) -->
+  <div class="command-overlay" id="command-center-modal">
+    <div class="command-box">
+      <div class="command-search-wrap">
+        <input type="text" class="command-input" id="command-search-input" placeholder="Search Synthex..." autocomplete="off">
+      </div>
+      <ul class="command-results" id="command-search-results">
+        <li class="command-item"><a href="#home">Navigate: Home</a></li>
+        <li class="command-item"><a href="#why-synthex">Navigate: Why Synthex</a></li>
+        <li class="command-item"><a href="#what-we-build">Navigate: What We Build</a></li>
+        <li class="command-item"><a href="#engineering-hub">Navigate: Engineering Hub</a></li>
+        <li class="command-item"><a href="#ai-showcase">Navigate: AI Agent Playground</a></li>
+        <li class="command-item"><a href="#tech-stack">Navigate: Technology Stack</a></li>
+        <li class="command-item"><a href="#industries">Navigate: Industries</a></li>
+        <li class="command-item"><a href="#case-studies">Navigate: Case Studies</a></li>
+        <li class="command-item"><a href="#about">Navigate: About Us</a></li>
+        <li class="command-item"><a href="#contact">Action: Book a Call</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
