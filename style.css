@@ -2503,3 +2503,133 @@ select.form-input option {
     gap: 2rem;
   }
 }
+/* --- High-Fidelity Mobile Alignment Overrides --- */
+
+/* Trust Stats Grid Mobile Optimization */
+@media (max-width: 768px) {
+  .trust-stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1rem !important;
+  }
+  .trust-stat {
+    padding: 1.5rem !important;
+  }
+  .stat-value {
+    font-size: 2.2rem !important;
+  }
+}
+
+/* Services Hub Mobile Scrollable Tabs */
+@media (max-width: 1024px) {
+  .services-sidebar {
+    padding-right: 0 !important;
+  }
+  .services-list-menu {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    gap: 0.6rem !important;
+    padding: 0.5rem 0.2rem 1rem 0.2rem !important;
+    margin-bottom: 1rem !important;
+    scrollbar-width: none !important;
+  }
+  .services-list-menu::-webkit-scrollbar {
+    display: none !important;
+  }
+  .services-menu-item {
+    flex-shrink: 0 !important;
+    padding: 0.8rem 1.2rem !important;
+    font-size: 0.9rem !important;
+    border-radius: 8px !important;
+    margin: 0 !important;
+    border: 1px solid var(--glass-border) !important;
+    background: var(--bg-card) !important;
+  }
+  .services-menu-item.active {
+    border-color: var(--primary) !important;
+  }
+  .services-menu-arrow {
+    display: none !important;
+  }
+  .service-console {
+    padding: 2rem 1.5rem !important;
+  }
+  .console-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+/* AI Agent Showcase Mobile Scrollable Tabs */
+@media (max-width: 992px) {
+  .playground-layout {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+  .agent-selector {
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    gap: 0.6rem !important;
+    padding: 0.5rem 0.2rem !important;
+    scrollbar-width: none !important;
+  }
+  .agent-selector::-webkit-scrollbar {
+    display: none !important;
+  }
+  .agent-btn {
+    flex-shrink: 0 !important;
+    padding: 0.8rem 1.2rem !important;
+    border-radius: 8px !important;
+  }
+  .agent-role {
+    display: none !important; /* Hide sub-role to fit names horizontally */
+  }
+  .agent-name {
+    font-size: 0.95rem !important;
+    margin: 0 !important;
+  }
+  .chat-console {
+    height: 450px !important;
+  }
+}
+
+/* Technology Stack Grid Mobile Optimization */
+@media (max-width: 768px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1rem !important;
+  }
+  .tech-category {
+    padding: 1.5rem !important;
+  }
+}
+@media (max-width: 480px) {
+  .tech-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Testimonials Grid Mobile Optimization */
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+}
+
+/* Case Studies Mobile Text Alignment & Padding */
+@media (max-width: 480px) {
+  .portfolio-card-content {
+    padding: 1.2rem !important;
+  }
+  .portfolio-title {
+    font-size: 1.35rem !important;
+  }
+  .portfolio-desc {
+    font-size: 0.9rem !important;
+  }
+  .portfolio-metric-tag {
+    font-size: 0.8rem !important;
+    padding: 0.3rem 0.6rem !important;
+  }
+}
